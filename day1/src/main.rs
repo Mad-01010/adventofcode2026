@@ -48,7 +48,7 @@ fn least_common(numbers: &[i32], k: usize) -> Vec<(i32, usize)> {
     let mut sorted: Vec<_> = occurrences.into_iter().collect();
     sorted.sort_by_key(|f| f.1); // sort by the i32 number descending
 
-    sorted.into_iter().take(k).collect() // take the top k numbers
+    sorted.into_iter().take(k).collect() // take the bottom k numbers
 }
 
 fn main() {
